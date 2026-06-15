@@ -1,0 +1,2 @@
+# Portafolio_master_IA_Eri
+Predictive Maintenance
