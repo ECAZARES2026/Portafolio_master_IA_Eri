@@ -51,3 +51,32 @@ Variable objetivo:
 ## Conclusión
 
 XGBoost presentó el mejor desempeño general al obtener el mayor Recall y F1 Score, convirtiéndose en la alternativa más adecuada para aplicaciones de mantenimiento predictivo donde es prioritario detectar la mayor cantidad posible de fallas reales.
+## Actualización Rev 2
+
+Mejoras implementadas:
+
+- Dataset desbalanceado documentado.
+- Optimización de hiperparámetros mediante Grid Search para Random Forest.
+- Optimización de hiperparámetros mediante Grid Search para XGBoost.
+- Evaluación mediante ROC-AUC.
+- Comparación de desempeño entre modelos.
+- Registro de experimentos utilizando MLflow.
+- Propuesta de despliegue en producción para mantenimiento predictivo industrial.
+
+### Resultados relevantes
+
+**Random Forest**
+- Optimizado mediante Grid Search.
+- Evaluado con Accuracy, Precision, Recall, F1-Score y ROC-AUC.
+
+**XGBoost**
+- Mejores parámetros encontrados:
+  - Learning Rate = 0.1
+  - Max Depth = 6
+  - N Estimators = 200
+- F1 Score = 0.745
+- ROC-AUC = 0.97
+
+### Conclusión
+
+XGBoost presentó el mejor desempeño general para la detección de fallas en maquinaria industrial, logrando una excelente capacidad de discriminación entre equipos con falla y equipos sin falla.
